@@ -102,7 +102,7 @@ Open `index.html` in your browser (or use the Live Server extension in VS Code).
 - Add a quiz timer
 - Save scores per user
 
-## Author
+## Author / owner
 
 **Mownika**
 - GitHub: [Mownika-70](https://github.com/Mownika-70)
